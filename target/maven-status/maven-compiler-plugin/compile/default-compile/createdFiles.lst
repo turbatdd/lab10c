@@ -1,0 +1,9 @@
+com/eregistrar/webapi/domain/InternationalStatus.class
+com/eregistrar/webapi/controller/StudentController.class
+com/eregistrar/webapi/service/StudentService.class
+com/eregistrar/webapi/dto/StudentRequestDTO.class
+com/eregistrar/webapi/ERegistrarWebApiApplication.class
+com/eregistrar/webapi/service/impl/StudentServiceImpl.class
+com/eregistrar/webapi/repository/StudentRepository.class
+com/eregistrar/webapi/domain/Student.class
+com/eregistrar/webapi/dto/StudentResponseDTO.class
